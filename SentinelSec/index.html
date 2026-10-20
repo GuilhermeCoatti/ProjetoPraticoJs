@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="SentinelSec: soluções em cibersegurança, proteção de dados e concientização digital"
+    />
+
+    <title>SentinelSec | Segurança digital</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="cabecalho">
+      <a href="#inicio" class="logo-container">
+        <img src="imagens/logo-sentinelsec.png" alt="Logo da SentinelSec" />
+      </a>
+
+      <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#ferramentas">Ferramentas</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="botao-contato"> Fale conosco </a>
+      </nav>
+    </header>
+    <main>
+      <!-- APRESENTAÇÂO-->
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <span class="etiqueta"> SEGURANÇA DIGITAL></span>
+          <h1>
+            Sua segurança digital começa
+            <span class="Destaque">aqui.</span>
+          </h1>
+          <p>
+            Protegemos suas informações, fortalecemos sistemas e ajudamos
+            emopresas a enfrantar os desafios do mundo digital.
+          </p>
+          <div class="hero-bottons">
+            <a href="#sobre" class="botao botao-secundario">
+              Conheça a SentinelSec
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="escudo">
+            <span>✓</span>
+          </div>
+          <div class="selo">PROTEÇÂO DIGITAL</div>
+        </div>
+      </section>
+
+      <!-- SOBRE A EMPRESA -->
+      <section class="secao-sobre" id="sobre">
+        <div class="secao-titulo">
+          <span class="etiqueta">QUEM SOMOS</span>
+          <h2>Segurança para o mundo conectado</h2>
+          <p>
+            A SentinelSec é uma empresa especializada em soluções de
+            cibersegurança, dedicada a proteger dados e sistemas contra ameaças
+            digitais.
+          </p>
+        </div>
+        <div class="sobre-conteudo">
+          <article class="sobre-card">
+            <h3>Nossa Missão</h3>
+            <p>
+              Promover a seguraça digital, por meio da prevenção, da
+              conscientização e da proteção de informações.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SERVIÇOS -->
+      <section class="secao de servicos" id="servicos">
+        <div class="secao-titulo">
+          <span class="etiqueta">O QUE FAZEMOS</span>
+          <h2>Nossas Soluções</h2>
+          <p>Conheça algumas das principais áreas da cibersegurança.</p>
+        </div>
+        <div class="servicos-grid">
+          <article class="servico-card">
+            <img
+              src="imagens/seguranca-redes.jpg"
+              alt="Proteção de redes de computadores"
+              class="solucao-imagem"
+            />
+            <h3>Segurança de Redes</h3>
+            <p>
+              Boas praticas para proteger redes, dispositivos e comunicações
+              contra acessos indevidos.
+            </p>
+          </article>
+          <article class="servico-card">
+            <img
+              src="imagens/teste-seguranca.jpg"
+              alt="Análise de segurança de sistemas"
+              class="solucao-imagem"
+            />
+            <h3>Teste de segurança</h3>
+            <p>
+              Avaliações autorizadas para identificar falhas e recomendar
+              melhorias nos sistemas.
+            </p>
+          </article>
+          <article class="servico-card">
+            <img
+              src="imagens/conscientizacao-digital.jpg"
+              alt="Conscientização sobre ameaças digitais"
+              class="solucao-imagem"
+            />
+            <h3>Concientização digital</h3>
+            <p>
+              Treinamentos para reconhecer golpes, phishing e outras ameaças
+              digitais.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- FERRAMENTAS INTERATIVAS -->
+      <section class="secao de ferramentas" id="ferramentas">
+        <div class="secao-titulo">
+          <span class="etiqueta">APRENDA NA PRÁTICA</span>
+          <h2>Central de segurança</h2>
+          <p>
+            Experimente nossas ferramentas interativas para aprender sobre
+            cibersegurança e proteção de dados.
+          </p>
+        </div>
+
+        <div class="ferramentas-grid">
+          <!-- VERIFICADOR DE SENHA -->
+          <article class="ferramenta-card">
+            <h3>Verificador de Senha</h3>
+            <p>
+              Digite uma senha de teste para conhecer alguns critérios de
+              segurança utilizados na avaliação de senhas.
+            </p>
+
+            <label for="senha">Digite sua senha:</label>
+
+            <div class="campo-senha">
+              <input
+                type="password"
+                id="senha"
+                placeholder="Digite sua senha"
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="verificarSenha"
+                class="botao-olho"
+                aria-label="Mostrar senha"
+              >
+                Mostrar senha
+              </button>
+            </div>
+
+            <div class="barra-forca" aria-hidden="true">
+              <div class="barra-progresso"></div>
+            </div>
+            <p id="resultado-senha" aria-live="polite">
+              A avaliação aparecerá aqui após digitar a senha.
+            </p>
+
+            <p class="aviso">
+              <strong>Aviso:</strong> Esta ferramenta é apenas para fins
+              educacionais. Não armazene senhas reais.
+            </p>
+          </article>
+          <!-- QUIZ -->
+          <article class="ferramenta-card">
+            <h3>Voce reconhece um phishing?</h3>
+
+            <p>
+              Você recebe um email urgente pedindo sua senha por meio de um link
+              desconhecido. O que você faz?
+            </p>
+
+            <div class="alternativas">
+              <button class="alternativa" data-resposta="errada">
+                A- Clicar rapidamente no link.
+              </button>
+              <button class="alternativa" data-resposta="certa">
+                B- Não clicar e verificar a mensagem por um canal oficial.
+              </button>
+              <button class="alternativa" data-resposta="errada">
+                C- Responder e fornecer a senha.
+              </button>
+            </div>
+
+            <p id="resultado-quiz" aria-live="polite">
+              Escolha uma alternativa para ver o resultado.
+            </p>
+
+            <button
+              type="button"
+              id="reiniciar-quiz"
+              class="botao botao secundario"
+            >
+              Tentar novamente
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section class="secao contato" id="contato">
+        <div class="secao-titulo">
+          <span class="etiqueta">ENTRE EM CONTATO</span>
+          <h2>Entre em contato</h2>
+          <p>
+            Preencha o formulário abaixo para entrar em contato conosco. Estamos
+            prontos para ajudar com suas necessidades de cibersegurança.
+          </p>
+        </div>
+
+        <form id="form-contato" class="form-contato">
+          <div class="campo">
+            <label for="nome">Nome completo</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Digite seu nome completo"
+              required
+              minlength="3"
+            />
+          </div>
+
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="seuemail@exemplo.com"
+              required
+            />
+          </div>
+
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione um assunto</option>
+              <option value="protecao">Proteção de dados</option>
+              <option value="redes">Segurança de redes</option>
+              <option value="testes">Testes de segurança</option>
+              <option value="treinamento">Treinamento</option>
+              <option value="outro">Outro assunto</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="5"
+              placeholder="Como podemos ajudar?"
+              required
+              minlength="10"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="botao botao-principal">
+            Enviar solicitação
+          </button>
+
+          <p id="status-formulario" aria-live="polite"></p>
+
+          <p class="aviso">
+            Este formulário é demonstrativo e não envia dados para um servidor.
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer class="rodape">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">S</span>
+        <span>Sentinel<span class="Destaque">Sec</span></span>
+      </a>
+
+      <p>
+        Projeto academico desenvolvido com HTML, CSS e JavaScript. Por Guilherme
+        Coatti da Silva. Todos os direitos reservados.
+      </p>
+      <p>&copy; <span id="ano"></span> SentinelSec.</p>
+    </footer>
+  </body>
+</html>
